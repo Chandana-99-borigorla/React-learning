@@ -1,0 +1,83 @@
+body{
+  background-color: black;
+  align-items: center;
+ 
+}
+
+
+
+
+.to-do-list{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: center;
+  margin-top:100px;
+  width:600px;
+  align-items: center;
+  margin-left: 200px;
+}
+h1{
+  font-size: 4rem;
+  color:aliceblue;
+  margin-left: 100px;
+}
+button{
+  font-size: 1.7rem;
+  font-size: bold;
+  padding:10px 20px;
+  color:white;
+  border:none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition:background-color 0.5 ease;
+  
+}
+.add-btn{
+  background-color: rgb(8, 216, 8);
+}
+.add-btn:hover{
+  background-color: rgb(133, 236, 133);
+}
+.delete-btn{
+  background-color: red;
+}
+.delete-btn:hover{
+  background-color: rgb(216, 84, 84);
+}
+.move-btn{
+  background-color: rgb(25, 232, 236);
+}
+.move-btn:hover{
+  background-color: rgba(0, 249, 254, 0.682);
+}
+input[type="text"]{
+  font-size: 1.6rem;
+  padding:10px;
+  border:2px solid rgb(123, 117, 117);
+  border-radius: 5px;
+  color:rgba(0, 0, 0, 0.451);
+  margin-left: 75px;
+}
+ol{
+  padding:0;
+
+}
+li{
+  font-size: 2rem;
+  font-size: bold;
+  background-color: aliceblue;
+  margin-bottom: 10px;
+  border:3px solid wheat;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  gap:10px;
+}
+.test{
+  flex:1;
+}
+.delete-btn, .move-btn{
+  padding:8px 12px;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
